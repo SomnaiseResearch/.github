@@ -5,10 +5,4 @@
   </picture>
 </p>
 
-<p align="center">
-  <strong>AI-powered research – simple, private, for everyone.</strong>
-</p>
 
-<p align="center">
-  <a href="https://[your-website]">Website</a>
-</p>
