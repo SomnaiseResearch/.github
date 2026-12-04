@@ -1,30 +1,18 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SixSentences/.github/main/profile/assets/sixsentences-mark.svg" width="96" alt="SixSentences mark">
-</p>
-
-<h1 align="center">SixSentences</h1>
-
-<p align="center"><strong>Open research software for work that stays inspectable.</strong></p>
+# Somnaise Research
 
 <p align="center">
-  <a href="https://sixsentences.com">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://app.sixsentences.com">Hosted workspace</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/SixSentences/sixsentences">Open-source project</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/SixSentences/sixsentences/issues">Roadmap and issues</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/somnaise-logo-negativ.svg" />
+    <img src="assets/somnaise-logo-farbig.svg" alt="Somnaise Research Logo" width="360" />
+  </picture>
 </p>
 
-SixSentences connects literature, evidence, research data, interviews, visuals,
-and writing while keeping inputs, transformations, provenance, and human
-decisions inspectable.
+<p align="center">
+  <strong>AI-powered research – simple, private, for everyone.</strong>
+</p>
 
-The [`sixsentences`](https://github.com/SixSentences/sixsentences) repository
-contains the self-hostable community stack. The integrated hosted service
-remains available at
-[app.sixsentences.com](https://app.sixsentences.com).
+<p align="center">
+  <a href="https://[your-website]">Website</a>
+</p>
 
-Project details, setup, scope, roadmap, security, and contribution guidance all
-live in the [main repository](https://github.com/SixSentences/sixsentences#readme).
-Contributions use Apache-2.0 and per-commit DCO sign-off.
+**Somnaise Research makes research with artificial intelligence simpler while protecting people's privacy.** We build tools that let anyone exercise their right to have their personal data deleted: clear, accessible, and with no expert knowledge required.
